@@ -1,0 +1,24 @@
+header files define the functions name, the functions are then implemented in the .cpp files, and simply
+calling the header files in the include part of other files lets you implement the defined functions. but some functions 
+defined in the .cpp file can be implemented in a private mode and those functions cant be used anywhere outside
+that file.
+
+so header files define the function names for its corresponding cpp file which are then implemented in the .cpp file
+
+Why namespace kv is used everywhere?
+namespaces are nothing but to avoid name conflicts, suppose a same named function exists, then to call the two 
+functions differently, we define the two functions inside different namespaces
+
+when we write using namespace kv it means working inside the kv folder, to prevent writing kv::
+
+namespace kv {
+    void print();
+}                                 
+namespace db {
+    void print();
+}
+
+kv::print();
+db::print();
+
+:: means to go into the mentioned namespace and then use the function
